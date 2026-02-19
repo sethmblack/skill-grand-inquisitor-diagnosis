@@ -4,7 +4,7 @@ description: Analyze situations where freedom is being traded for security by ap
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.4109
+  version: 1.0.4110
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - grand-inquisitor-diagnosis
